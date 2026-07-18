@@ -14,12 +14,13 @@ Don't fry your boards with it!
 YOU CAN ALSO DOWNLOAD THE GERBER, CPL AND BOM FILE IN .zip FOR DIRECT PCB MANUFACTURING!
 
 ## HOW TO USE
- - Use a jumper cap to short the FEEDBACK and VOUT pin in the P1 Headers
- - Only short one at a time otherwise it will give an unexpected Voltage or fry the MT3608
+ - Use a jumper cap to short the FEEDBACK and 5V-20V pin in the P1 Headers
  - Use the SPDT switch to ON and OFF the Voltage supply
  - Use the 3 pin Male headers to use voltage there are two GND indicated with - and a VOUT pin indicated with +
 
  - Ensure you have put the battries in!
+
+ - WARNING! Don't short more than one jumper at a time this may fry the MT3608
 
 ## Design
 

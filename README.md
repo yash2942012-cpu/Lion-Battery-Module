@@ -1,6 +1,6 @@
 # Lion-Battery-Module
 
-This I a tiny module to power your hardware projects. It has li ion battery holder, a charging module and a boost converter to obtain Voltages upto 5V, 9V, 12V, 15V and 20V.
+This is a tiny module to power your hardware projects. It has li ion battery holder, a charging module and a boost converter to obtain Voltages upto 5V, 9V, 12V, 15V and 20V.
 
 Don't fry your boards with it!
 
@@ -13,11 +13,9 @@ Don't fry your boards with it!
 <img width="1075" height="452" alt="Screenshot from 2026-07-17 19-46-23" src="https://github.com/user-attachments/assets/c1302591-8c1a-4557-8975-9cabdda59772" />
 YOU CAN ALSO DOWNLOAD THE GERBER, CPL AND BOM FILE IN .zip FOR DIRECT PCB MANUFACTURING!
 
-!THE .csv FORMAT FILES ARE NOT WORKING.
-
 ## HOW TO USE
  - Use a jumper cap to short the FEEDBACK and VOUT pin in the P1 Headers
- - Only short one at a time otherwise it will give an unexpected Voltage
+ - Only short one at a time otherwise it will give an unexpected Voltage or fry the MT3608
  - Use the SPDT switch to ON and OFF the Voltage supply
  - Use the 3 pin Male headers to use voltage there are two GND indicated with - and a VOUT pin indicated with +
 

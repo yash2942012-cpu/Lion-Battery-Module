@@ -1,4 +1,5 @@
 # Lion-Battery-Module
+<img width="1983" height="793" alt="LION BATTERY BANNER" src="https://github.com/user-attachments/assets/e6e0eac0-8337-42bc-8028-e2434a452cea" />
 
 This is a tiny module to power your hardware projects. It has li ion battery holder, a charging module and a boost converter to obtain Voltages upto 5V, 9V, 12V, 15V and 20V.
 
